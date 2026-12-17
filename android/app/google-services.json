@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "502864201112",
+    "project_id": "csw434-advanced-web",
+    "storage_bucket": "csw434-advanced-web.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:502864201112:android:75ed60808b1aa78c4c57ed",
+        "android_client_info": {
+          "package_name": "com.motionexam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdL9DCB0AZP9kS_H4vAXbgmnmwKioBIhs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
